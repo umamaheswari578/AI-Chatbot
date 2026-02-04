@@ -1,0 +1,22 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(1200px 700px at 10% 10%, #14213d 0%, #0b1020 55%, #070a14 100%);
+  color: #e5e7eb;
+  font-family: "Space Grotesk", system-ui, -apple-system, sans-serif;
+}
+
+button,
+input,
+textarea {
+  font-family: inherit;
+}
